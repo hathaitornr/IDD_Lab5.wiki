@@ -110,4 +110,5 @@ void loop() {
 ```
 #### a. Include your accelerometer read-out code in your write-up.
 Code as shown above. <br /><br />
+**Read-out** <br />
 <img src="https://github.com/hathaitornr/IDD_Lab5/blob/master/pics/B2.png" width="200" height="300">
