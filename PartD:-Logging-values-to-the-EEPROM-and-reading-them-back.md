@@ -19,7 +19,7 @@ N/A
 
 ## 4. Create your data logger! 
 
-<img src="https://github.com/hathaitornr/IDD_Lab5/blob/master/pics/Data_Logger.jpg" width="350" height="225"><br /><br />
+<img src="https://github.com/hathaitornr/IDD_Lab5/blob/master/pics/Data_Logger.jpg" width="325" height="225"><br /><br />
 Link to our [VIDEO](https://drive.google.com/file/d/1-8cJG2_d1un3mLvvaLjpAbwuNeVXOuCH/view?usp=sharing)
 
 **Code** <br />
